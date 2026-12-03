@@ -1,0 +1,201 @@
+rank,name,status,rule,reason
+1,"Bitcoin",excluded,E4,Bitcoin or Bitcoin-adjacent (author conflict; registry constraint)
+2,"Ethereum",excluded,E5,case already narrated in the paper or registered counter-case
+3,"Tether",excluded,E1,stablecoin or asset-backed token
+4,"Litecoin",eligible,,
+5,"XRP",eligible,,
+6,"Polkadot",eligible,,
+7,"Bitcoin Cash",excluded,E4,Bitcoin or Bitcoin-adjacent (author conflict; registry constraint)
+8,"Cardano",eligible,,
+9,"Binance Coin",eligible,,
+10,"Chainlink",eligible,,
+11,"USD Coin",excluded,E1,stablecoin or asset-backed token
+12,"Wrapped Bitcoin",excluded,E2,wrapped or bridged representation
+13,"Bitcoin SV",excluded,E4,Bitcoin or Bitcoin-adjacent (author conflict; registry constraint)
+14,"Stellar",eligible,,
+15,"EOS",excluded,E5,case already narrated in the paper or registered counter-case
+16,"Monero",eligible,,
+17,"THETA",eligible,,
+18,"TRON",eligible,,
+19,"NEM",eligible,,
+20,"VeChain",eligible,,
+21,"Tezos",eligible,,
+22,"Celsius",excluded,E3,centralized exchange or company platform token
+23,"Uniswap",excluded,E5,case already narrated in the paper or registered counter-case
+24,"UNUS SED LEO",excluded,E3,centralized exchange or company platform token
+25,"Crypto.com Coin",excluded,E3,centralized exchange or company platform token
+26,"Dogecoin",eligible,,
+27,"Cosmos",eligible,,
+28,"Dai",excluded,E1,stablecoin or asset-backed token
+29,"Binance USD",excluded,E1,stablecoin or asset-backed token
+30,"Neo",eligible,,
+31,"Aave",eligible,,
+32,"Synthetix",eligible,,
+33,"Revain",eligible,,
+34,"Huobi Token",eligible,,
+35,"Filecoin",eligible,,
+36,"Dash",eligible,,
+37,"IOTA",eligible,,
+38,"Ethereum Classic",eligible,,
+39,"Zilliqa",eligible,,
+40,"yearn.finance",eligible,,
+41,"Maker",eligible,,
+42,"FTX Token",excluded,E3,centralized exchange or company platform token
+43,"Compound",eligible,,
+44,"Zcash",eligible,,
+45,"SushiSwap",excluded,E5,case already narrated in the paper or registered counter-case
+46,"Kusama",eligible,,
+47,"Decred",eligible,,
+48,"Waves",eligible,,
+49,"Algorand",eligible,,
+50,"UMA",eligible,,
+51,"OKB",excluded,E3,centralized exchange or company platform token
+52,"DigiByte",eligible,,
+53,"OMG Network",eligible,,
+54,"renBTC",excluded,E2,wrapped or bridged representation
+55,"Ontology",eligible,,
+56,"Elrond",eligible,,
+57,"The Graph",eligible,,
+58,"Nexo",excluded,E3,centralized exchange or company platform token
+59,"Blockstack",excluded,E4,Bitcoin or Bitcoin-adjacent (author conflict; registry constraint)
+60,"Basic Attention Token",eligible,,
+61,"Loopring",eligible,,
+62,"Terra",excluded,E5,case already narrated in the paper or registered counter-case
+63,"BitTorrent",eligible,,
+64,"Reserve Rights",eligible,,
+65,"Ren",eligible,,
+66,"0x",eligible,,
+67,"NEAR Protocol",eligible,,
+68,"ICON",eligible,,
+69,"TrueUSD",excluded,E1,stablecoin or asset-backed token
+70,"Avalanche",eligible,,
+71,"Ampleforth",eligible,,
+72,"Paxos Standard",excluded,E1,stablecoin or asset-backed token
+73,"Qtum",eligible,,
+74,"SwissBorg",excluded,E3,centralized exchange or company platform token
+75,"THORChain",eligible,,
+76,"Nano",eligible,,
+77,"Hedera Hashgraph",eligible,,
+78,"Siacoin",eligible,,
+79,"HUSD",excluded,E1,stablecoin or asset-backed token
+80,"Energy Web Token",eligible,,
+81,"Augur",eligible,,
+82,"TerraUSD",excluded,E1,stablecoin or asset-backed token
+83,"ABBC Coin",eligible,,
+84,"Celo",eligible,,
+85,"Kyber Network",eligible,,
+86,"NXM",eligible,,
+87,"Ocean Protocol",eligible,,
+88,"Theta Fuel",eligible,,
+89,"Lisk",eligible,,
+90,"Bitcoin Gold",excluded,E4,Bitcoin or Bitcoin-adjacent (author conflict; registry constraint)
+91,"Verge",eligible,,
+92,"HedgeTrade",eligible,,
+93,"Horizen",eligible,,
+94,"Band Protocol",eligible,,
+95,"MaidSafeCoin",eligible,,
+96,"Bancor",eligible,,
+97,"Quant",eligible,,
+98,"Holo",eligible,,
+99,"ZB Token",excluded,E3,centralized exchange or company platform token
+100,"Gnosis",eligible,,
+101,"CyberVein",eligible,,
+102,"Status",eligible,,
+103,"Aragon",eligible,,
+104,"Decentraland",eligible,,
+105,"Enjin Coin",eligible,,
+106,"Balancer",eligible,,
+107,"Ravencoin",eligible,,
+108,"Curve DAO Token",eligible,,
+109,"Numeraire",eligible,,
+110,"Chiliz",eligible,,
+111,"RSK Infrastructure Framework",excluded,E4,Bitcoin or Bitcoin-adjacent (author conflict; registry constraint)
+112,"Solana",excluded,E5,case already narrated in the paper or registered counter-case
+113,"Matic Network",eligible,,
+114,"MonaCoin",eligible,,
+115,"Bitcoin Diamond",excluded,E4,Bitcoin or Bitcoin-adjacent (author conflict; registry constraint)
+116,"Nervos Network",eligible,,
+117,"DxChain Token",eligible,,
+118,"IOST",eligible,,
+119,"Arweave",eligible,,
+120,"Kin",eligible,,
+121,"Orchid",eligible,,
+122,"Bytom",eligible,,
+123,"Helium",eligible,,
+124,"1inch",eligible,,
+125,"Unibright",eligible,,
+126,"Ardor",eligible,,
+127,"PAX Gold",excluded,E1,stablecoin or asset-backed token
+128,"Kleros",eligible,,
+129,"BitShares",eligible,,
+130,"Golem",eligible,,
+131,"Divi",eligible,,
+132,"Syntropy",eligible,,
+133,"Storj",eligible,,
+134,"Injective Protocol",eligible,,
+135,"Kava.io",eligible,,
+136,"Swipe",excluded,E3,centralized exchange or company platform token
+137,"Utrust",excluded,E3,centralized exchange or company platform token
+138,"Steem",eligible,,
+139,"Velas",eligible,,
+140,"iExec RLC",eligible,,
+141,"TrustSwap",eligible,,
+142,"TomoChain",eligible,,
+143,"DFI.Money",eligible,,
+144,"Oasis Network",eligible,,
+145,"Civic",eligible,,
+146,"Komodo",eligible,,
+147,"Serum",eligible,,
+148,"aelf",eligible,,
+149,"Keep3rV1",eligible,,
+150,"Ankr",eligible,,
+151,"KuCoin Shares",excluded,E3,centralized exchange or company platform token
+152,"OriginTrail",eligible,,
+153,"JUST",eligible,,
+154,"FunFair",eligible,,
+155,"LBRY Credits",eligible,,
+156,"Polymath",eligible,,
+157,"Uquid Coin",excluded,E3,centralized exchange or company platform token
+158,"WAX",eligible,,
+159,"Wanchain",eligible,,
+160,"Alpha Finance Lab",eligible,,
+161,"Electroneum",eligible,,
+162,"Hive",eligible,,
+163,"SingularityNET",eligible,,
+164,"Fantom",eligible,,
+165,"Energi",eligible,,
+166,"Ark",eligible,,
+167,"Haven Protocol",eligible,,
+168,"Melon",eligible,,
+169,"Stratis",eligible,,
+170,"Everipedia",eligible,,
+171,"ReddCoin",eligible,,
+172,"Pundi X",eligible,,
+173,"The Midas Touch Gold",excluded,E1,stablecoin or asset-backed token
+174,"Nexalt",eligible,,
+175,"Fetch.ai",eligible,,
+176,"Power Ledger",eligible,,
+177,"Harmony",eligible,,
+178,"ShareToken",eligible,,
+179,"Syscoin",eligible,,
+180,"MCO",excluded,E3,centralized exchange or company platform token
+181,"AdEx Network",eligible,,
+182,"STASIS EURO",excluded,E1,stablecoin or asset-backed token
+183,"IoTeX",eligible,,
+184,"Handshake",eligible,,
+185,"IRISnet",eligible,,
+186,"LTO Network",eligible,,
+187,"DIA",eligible,,
+188,"GateToken",eligible,,
+189,"Populous",eligible,,
+190,"xDai",eligible,,
+191,"QuarkChain",eligible,,
+192,"Travala.com",excluded,E3,centralized exchange or company platform token
+193,"Nimiq",eligible,,
+194,"SOLVE",eligible,,
+195,"Firo",eligible,,
+196,"Voyager Token",excluded,E3,centralized exchange or company platform token
+197,"Tellor",eligible,,
+198,"Aion",eligible,,
+199,"Ultra",eligible,,
+200,"Super Zero Protocol",eligible,,

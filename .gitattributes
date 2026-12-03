@@ -1,0 +1,4 @@
+# Keep byte-exact files byte-exact on every platform (frame.csv is hash-checked by draw.py)
+registry/battery/frame.csv -text
+*.py -text
+*.md text eol=lf

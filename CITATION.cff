@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this framework or repository, please cite the working paper as below. Repository code is MIT-licensed; the paper and prose documentation are CC BY 4.0 (see LICENSE)."
+title: "Protocol Evolution Dynamics: A Multi-Dimensional Framework for Analyzing Cryptocurrency Protocol Adoption"
+type: software
+authors:
+  - family-names: "Meneses Falconi"
+    given-names: "Felipe"
+    affiliation: "Independent Researcher"
+    email: "fmfalconi@protonmail.com"
+    orcid: "https://orcid.org/0009-0000-6352-2904"
+version: "1.0.0"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24798915"
+repository-code: "https://github.com/fmfalconi/protocol-evolution-dynamics"
+license: MIT
+keywords:
+  - cryptocurrency adoption
+  - protocol evolution
+  - network effects
+  - coordination
+  - DeFi
+  - switching costs
+  - technology diffusion
+abstract: "Six-dimensional framework for analyzing coordination transitions between cryptocurrency protocols (paper v2.3), with a verifiability-first estimation methodology, a fully specified validation program built for public registration, null baselines, and an append-only forward-prediction registry."
+preferred-citation:
+  type: report
+  title: "Protocol Evolution Dynamics: A Multi-Dimensional Framework for Analyzing Cryptocurrency Protocol Adoption"
+  authors:
+    - family-names: "Meneses Falconi"
+      given-names: "Felipe"
+      affiliation: "Independent Researcher"
+      email: "fmfalconi@protonmail.com"
+      orcid: "https://orcid.org/0009-0000-6352-2904"
+  year: 2026
+  month: 12
+  version: "2.3"
+  status: preprint
+  doi: "10.5281/zenodo.24798915"
+  url: "https://doi.org/10.5281/zenodo.24798915"
+  license: CC-BY-4.0
+  publisher:
+    name: "Zenodo"
