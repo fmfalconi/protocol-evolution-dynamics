@@ -512,3 +512,33 @@ No rubric, threshold, baseline, failure condition, frame, draw rule or deadline 
 
 **Not applied, with reasons.** The proposed Xu et al. detail "Article 238, 1–50" could not be confirmed against an ACM or Crossref record from here (the October 30 check above also left the page range unconfirmed). The reference keeps its verified DOI, which identifies the article.
 
+
+---
+## Addendum 29 — December 4, 2026: public release (R = 2026-12-03) and the battery draw
+
+**Release.** PED v1.0.0 was published on December 3, 2026. The GitHub release v1.0.0 (tag at commit 2bb8374) and the Zenodo record (DOI 10.5281/zenodo.24798915; concept DOI 10.5281/zenodo.24798914) both went public that day, so **R = 2026-12-03**. The release-day facts are recorded here, as the release procedure requires. Addendum 28 and all earlier text are unchanged; its "Claude Doc at rev 292" pointer stays as the record of the final pre-DOI text.
+
+**Final release files**, identical on GitHub and Zenodo (verified against the build: GitHub's displayed SHA-256 values and Zenodo's MD5 values both match):
+- `ped-repo-v1.0.0.zip`: SHA-256 `da146215d29acc23c24eec327cdb40e18c0b6d911b90440ccd945c73ba84a871`, 51 files.
+- `PED_Main_Paper_v2.3.pdf`: SHA-256 `a452879592738798b45f35a6b9df205241dc6e243d42067aac6d7a1a6f034c11`, 23 pages.
+
+**The release build.** It filled only the DOI and date slots: `CITATION.cff` (`doi`, `date-released: 2026-12-03`), the README and the paper byline. In the paper's source (the Claude Doc, rev 293), the byline phrase "Independent release — repository and archival DOI at publication" now reads "DOI: 10.5281/zenodo.24798915 · Repository: github.com/fmfalconi/protocol-evolution-dynamics". No other text changed. Before publication:
+- both test suites passed (24 and 6);
+- the frame and draw hashes were unchanged;
+- `CITATION.cff` validated against CFF 1.2.0.
+
+**OpenTimestamps.** Proofs for the zip and the paper PDF were created on December 3, checked to contain the files' SHA-256 values, and attached to the GitHub release. The Bitcoin-confirmed proofs are added to the repository when available.
+
+**Release-day corrections and settings:**
+- **GitHub About box.** Before the repository was made public, its description was found to read "pre-registered validation program". That is the claim this program does not make before Phase 1. It was replaced with: "a six-dimensional framework for cryptocurrency protocol adoption, with its validation program and reproducibility repository".
+- **GitHub release immutability** was enabled after publication.
+- **`registry/entries/.gitkeep`.** GitHub's web upload skips empty files, so it was added in a second commit.
+- **Zenodo.** A keyword typo ("netowrk effects") was corrected before publication. The book's ISBN is displayed by Zenodo as `979-8--98261190-1`; that is Zenodo's own hyphenation of a 979-8 ISBN, and the identifier is 9798982611901.
+- **SSRN submission:** deferred (Addendum 28).
+
+**Deadlines.** The computed dates are published in `registry/RELEASE-RECORD.md`, as §8.13's provability rule requires. Reader and rater recruitment is due **2027-12-03**.
+
+**The battery draw (R+1).**
+- **Seed block:** under `registry/battery/SAMPLING-FRAME.md`, it is Bitcoin block **978677**, hash `000000000000000000016d2779c608b2f8645cb13edf85db662850f6f685f26e`, timestamp 2026-12-04 00:00:44 UTC. Blocks 978662–978676 are all timestamped before midnight, and the block had well over 6 confirmations when read.
+- **The draw:** `draw.py` was run from the released archive after verifying the frozen frame hash. The battery, the full reserve sequence and the rule check are published verbatim in `registry/battery/DRAW.md`, a release record outside `registry/entries/` that starts no registry clock.
+- **Order of events:** the seed was confirmed under the rule before the result was shown to the author.
